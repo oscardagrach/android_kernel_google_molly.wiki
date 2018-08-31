@@ -17,7 +17,8 @@ The device has the following hardware features:
 
 ***
 
-**Datasheets**
+**Datasheets:**
+
 LED Driver: http://www.ti.com/lit/ds/symlink/lp5521.pdf
 
 Voltage Monitor: http://www.ti.com/lit/ds/symlink/ina3221.pdf
