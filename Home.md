@@ -7,7 +7,7 @@ The device has the following hardware features:
 * 2GB DDR3L
 * 4+1 Cortex-A15 processors
 * 16GB Toshiba eMMC JEDEC 4.51 compliant
-* Marvell SD8797 802.11n WLAN + Bluetooth LE (SDIO)
+* Marvell SD8797 802.11n WLAN + Bluetooth (AVASTAR?) (SDIO)
 * SMSC LAN7930 USB to Ethernet (100Mbps)
 * Custom 72-core GPU
 * TPS65913 PMIC (I2C)
