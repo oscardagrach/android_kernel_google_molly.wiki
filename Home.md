@@ -19,7 +19,11 @@ The device has the following hardware features:
 
 **Datasheets**
 LED Driver: http://www.ti.com/lit/ds/symlink/lp5521.pdf
+
 Voltage Monitor: http://www.ti.com/lit/ds/symlink/ina3221.pdf
+
 PMIC: https://datasheet.octopart.com/TPS65913B2B8YFFR-Texas-Instruments-datasheet-15032783.pdf
+
 Temp Sensor: https://www.onsemi.com/pub/Collateral/NCT1008-D.PDF
+
 SoC: Tegra 4 Technical Reference Manual available through Nvidia Developer Program (No NDA required)
